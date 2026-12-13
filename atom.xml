@@ -11,7 +11,7 @@
   <rights>All rights reserved 2026, Oldman</rights>
   <subtitle>分享技术与知识</subtitle>
   <title>Oldman的技术博客</title>
-  <updated>2026-12-13T09:39:57.369Z</updated>
+  <updated>2026-12-13T09:42:04.263Z</updated>
   <entry>
     <author>
       <name>Oldman</name>
@@ -27,7 +27,7 @@
     <published>2026-12-13T09:40:00.000Z</published>
     <summary>看到一篇「4GB 显卡就能跑 Qwen4-35B-A3B 无审查版」的本地部署教程，我先没急着装，而是把本地部署大模型的痛点一个个核实了一遍：门槛宣传打折、内存被吃光、量化伤智力、长上下文等到怀疑人生、Agent 多轮卡顿、笔记本散热、下载与环境折腾、安全风险……对照我的 RTX 4060 Laptop + 32GB 内存，结论是聊天能流畅，但痛点太多，先不装。</summary>
     <title>😖 本地部署大模型的痛点：以 Qwen4-35B-A3B 为例，我的 4060 笔记本为什么先不装</title>
-    <updated>2026-12-13T09:39:57.369Z</updated>
+    <updated>2026-12-13T09:42:04.263Z</updated>
   </entry>
   <entry>
     <author>
@@ -173,8 +173,8 @@
     <category term="教程" scheme="https://oldman8850.github.io/tags/%E6%95%99%E7%A8%8B/"/>
     <category term="Hermes Agent" scheme="https://oldman8850.github.io/tags/Hermes-Agent/"/>
     <category term="Hexo" scheme="https://oldman8850.github.io/tags/Hexo/"/>
-    <category term="博客搭建" scheme="https://oldman8850.github.io/tags/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
     <category term="Butterfly" scheme="https://oldman8850.github.io/tags/Butterfly/"/>
+    <category term="博客搭建" scheme="https://oldman8850.github.io/tags/%E5%8D%9A%E5%AE%A2%E6%90%AD%E5%BB%BA/"/>
     <id>https://oldman8850.github.io/2026/06/11/%E5%A6%82%E4%BD%95%E5%9C%A8Hermes-Agent%E4%B8%AD%E9%85%8D%E7%BD%AEHexo-Butterfly%E4%B8%BB%E9%A2%98/</id>
     <link href="https://oldman8850.github.io/2026/06/11/%E5%A6%82%E4%BD%95%E5%9C%A8Hermes-Agent%E4%B8%AD%E9%85%8D%E7%BD%AEHexo-Butterfly%E4%B8%BB%E9%A2%98/"/>
     <published>2026-06-11T03:02:55.000Z</published>
