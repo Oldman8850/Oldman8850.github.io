@@ -11,7 +11,7 @@
   <rights>All rights reserved 2026, Oldman</rights>
   <subtitle>分享技术与知识</subtitle>
   <title>Oldman的技术博客</title>
-  <updated>2026-12-13T09:38:20.414Z</updated>
+  <updated>2026-12-13T09:39:57.369Z</updated>
   <entry>
     <author>
       <name>Oldman</name>
@@ -19,15 +19,15 @@
     <category term="AI 工具" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/"/>
     <category term="经验总结" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
     <category term="AI助手" scheme="https://oldman8850.github.io/tags/AI%E5%8A%A9%E6%89%8B/"/>
+    <category term="经验总结" scheme="https://oldman8850.github.io/tags/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
     <category term="本地大模型" scheme="https://oldman8850.github.io/tags/%E6%9C%AC%E5%9C%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
     <category term="Qwen" scheme="https://oldman8850.github.io/tags/Qwen/"/>
-    <category term="经验总结" scheme="https://oldman8850.github.io/tags/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
     <id>https://oldman8850.github.io/2026/12/13/08-%E6%9C%AC%E5%9C%B0%E8%B7%91Qwen4-35B-A3B-4060%E7%AC%94%E8%AE%B0%E6%9C%AC%E6%B5%81%E7%95%85%E5%90%97/</id>
     <link href="https://oldman8850.github.io/2026/12/13/08-%E6%9C%AC%E5%9C%B0%E8%B7%91Qwen4-35B-A3B-4060%E7%AC%94%E8%AE%B0%E6%9C%AC%E6%B5%81%E7%95%85%E5%90%97/"/>
     <published>2026-12-13T09:40:00.000Z</published>
-    <summary>看到一篇「4GB 显卡就能跑 Qwen4-35B-A3B 无审查版」的本地部署教程，我先没急着装，而是核实了模型真伪、量化版本和硬件要求，再对照自己 RTX 4060 Laptop + 32GB 内存的笔记本推演了一遍：聊天能流畅，当主力 Agent 会难受。这篇把研究过程和结论都写清楚，给同样想本地跑大模型的人参考。</summary>
-    <title>💻 4GB 显卡就能跑？Qwen4-35B-A3B 无审查版，我的 4060 笔记本到底流不流畅</title>
-    <updated>2026-12-13T09:38:20.414Z</updated>
+    <summary>看到一篇「4GB 显卡就能跑 Qwen4-35B-A3B 无审查版」的本地部署教程，我先没急着装，而是把本地部署大模型的痛点一个个核实了一遍：门槛宣传打折、内存被吃光、量化伤智力、长上下文等到怀疑人生、Agent 多轮卡顿、笔记本散热、下载与环境折腾、安全风险……对照我的 RTX 4060 Laptop + 32GB 内存，结论是聊天能流畅，但痛点太多，先不装。</summary>
+    <title>😖 本地部署大模型的痛点：以 Qwen4-35B-A3B 为例，我的 4060 笔记本为什么先不装</title>
+    <updated>2026-12-13T09:39:57.369Z</updated>
   </entry>
   <entry>
     <author>
