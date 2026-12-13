@@ -11,7 +11,7 @@
   <rights>All rights reserved 2026, Oldman</rights>
   <subtitle>分享技术与知识</subtitle>
   <title>Oldman的技术博客</title>
-  <updated>2026-12-13T09:49:16.061Z</updated>
+  <updated>2026-12-13T09:53:17.861Z</updated>
   <entry>
     <author>
       <name>Oldman</name>
@@ -27,7 +27,7 @@
     <published>2026-12-13T09:40:00.000Z</published>
     <summary>看到一篇「4GB 显卡就能跑 Qwen4-35B-A3B 无审查版」的本地部署教程，我先没急着装，而是把本地部署大模型的痛点一个个核实了一遍：门槛宣传打折、内存被吃光、量化伤智力、长上下文等到怀疑人生、Agent 多轮卡顿、笔记本散热、下载与环境折腾、安全风险……对照我的 RTX 4060 Laptop + 32GB 内存，结论是聊天能流畅，但痛点太多，先不装。</summary>
     <title>😖 本地部署大模型的痛点：以 Qwen4-35B-A3B 为例，我的 4060 笔记本为什么先不装</title>
-    <updated>2026-12-13T09:49:16.061Z</updated>
+    <updated>2026-12-13T09:53:17.861Z</updated>
   </entry>
   <entry>
     <author>
@@ -44,7 +44,7 @@
     <published>2026-07-01T14:50:00.000Z</published>
     <summary>一个普通用户用 Hermes Desktop 半年的真实结论。它不是万能的，但它身上有些东西，是 ChatGPT 网页版和多数 AI 编程 CLI 都给不了我的。我把&quot;它能干什么、不能干什么、什么时候该切走&quot;写明白。</summary>
     <title>🛡️ 为什么我还在用 Hermes Desktop：5 个它干得了 + 5 个它真干不了的事</title>
-    <updated>2026-12-13T09:29:09.281Z</updated>
+    <updated>2026-12-13T09:53:17.867Z</updated>
   </entry>
   <entry>
     <author>
@@ -162,7 +162,7 @@
     <published>2026-06-11T06:30:00.000Z</published>
     <summary>深度评测小米开源的 MiMo Code AI 编程助手。从架构（OpenCode fork）、跨会话记忆、上下文管理、多智能体模式、模型支持五个维度分析，告诉你它值不值得用、和 Claude Code 有什么差异、什么场景下应该选它。</summary>
     <title>MiMo Code 评测：小米开源的 AI 编程助手值得用吗？</title>
-    <updated>2026-12-13T09:25:55.685Z</updated>
+    <updated>2026-12-13T09:53:17.871Z</updated>
   </entry>
   <entry>
     <author>
