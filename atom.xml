@@ -11,7 +11,24 @@
   <rights>All rights reserved 2026, Oldman</rights>
   <subtitle>分享技术与知识</subtitle>
   <title>Oldman的技术博客</title>
-  <updated>2026-12-13T09:29:09.281Z</updated>
+  <updated>2026-12-13T09:38:20.414Z</updated>
+  <entry>
+    <author>
+      <name>Oldman</name>
+    </author>
+    <category term="AI 工具" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/"/>
+    <category term="经验总结" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
+    <category term="AI助手" scheme="https://oldman8850.github.io/tags/AI%E5%8A%A9%E6%89%8B/"/>
+    <category term="本地大模型" scheme="https://oldman8850.github.io/tags/%E6%9C%AC%E5%9C%B0%E5%A4%A7%E6%A8%A1%E5%9E%8B/"/>
+    <category term="Qwen" scheme="https://oldman8850.github.io/tags/Qwen/"/>
+    <category term="经验总结" scheme="https://oldman8850.github.io/tags/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
+    <id>https://oldman8850.github.io/2026/12/13/08-%E6%9C%AC%E5%9C%B0%E8%B7%91Qwen4-35B-A3B-4060%E7%AC%94%E8%AE%B0%E6%9C%AC%E6%B5%81%E7%95%85%E5%90%97/</id>
+    <link href="https://oldman8850.github.io/2026/12/13/08-%E6%9C%AC%E5%9C%B0%E8%B7%91Qwen4-35B-A3B-4060%E7%AC%94%E8%AE%B0%E6%9C%AC%E6%B5%81%E7%95%85%E5%90%97/"/>
+    <published>2026-12-13T09:40:00.000Z</published>
+    <summary>看到一篇「4GB 显卡就能跑 Qwen4-35B-A3B 无审查版」的本地部署教程，我先没急着装，而是核实了模型真伪、量化版本和硬件要求，再对照自己 RTX 4060 Laptop + 32GB 内存的笔记本推演了一遍：聊天能流畅，当主力 Agent 会难受。这篇把研究过程和结论都写清楚，给同样想本地跑大模型的人参考。</summary>
+    <title>💻 4GB 显卡就能跑？Qwen4-35B-A3B 无审查版，我的 4060 笔记本到底流不流畅</title>
+    <updated>2026-12-13T09:38:20.414Z</updated>
+  </entry>
   <entry>
     <author>
       <name>Oldman</name>
@@ -19,8 +36,8 @@
     <category term="AI 工具" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/"/>
     <category term="经验总结" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
     <category term="Hermes Agent" scheme="https://oldman8850.github.io/tags/Hermes-Agent/"/>
-    <category term="工具评测" scheme="https://oldman8850.github.io/tags/%E5%B7%A5%E5%85%B7%E8%AF%84%E6%B5%8B/"/>
     <category term="AI助手" scheme="https://oldman8850.github.io/tags/AI%E5%8A%A9%E6%89%8B/"/>
+    <category term="工具评测" scheme="https://oldman8850.github.io/tags/%E5%B7%A5%E5%85%B7%E8%AF%84%E6%B5%8B/"/>
     <category term="经验总结" scheme="https://oldman8850.github.io/tags/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
     <id>https://oldman8850.github.io/2026/07/01/07-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E8%BF%98%E5%9C%A8%E7%94%A8Hermes-Desktop/</id>
     <link href="https://oldman8850.github.io/2026/07/01/07-%E4%B8%BA%E4%BB%80%E4%B9%88%E6%88%91%E8%BF%98%E5%9C%A8%E7%94%A8Hermes-Desktop/"/>
@@ -36,8 +53,8 @@
     <category term="AI 工具" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/"/>
     <category term="经验总结" scheme="https://oldman8850.github.io/categories/AI-%E5%B7%A5%E5%85%B7/%E7%BB%8F%E9%AA%8C%E6%80%BB%E7%BB%93/"/>
     <category term="AI编程" scheme="https://oldman8850.github.io/tags/AI%E7%BC%96%E7%A8%8B/"/>
-    <category term="工具评测" scheme="https://oldman8850.github.io/tags/%E5%B7%A5%E5%85%B7%E8%AF%84%E6%B5%8B/"/>
     <category term="AI助手" scheme="https://oldman8850.github.io/tags/AI%E5%8A%A9%E6%89%8B/"/>
+    <category term="工具评测" scheme="https://oldman8850.github.io/tags/%E5%B7%A5%E5%85%B7%E8%AF%84%E6%B5%8B/"/>
     <category term="经验" scheme="https://oldman8850.github.io/tags/%E7%BB%8F%E9%AA%8C/"/>
     <id>https://oldman8850.github.io/2026/06/15/06-AI%E4%B8%89%E4%BB%B6%E5%A5%97%E6%90%AD%E5%8D%9A%E5%AE%A2/</id>
     <link href="https://oldman8850.github.io/2026/06/15/06-AI%E4%B8%89%E4%BB%B6%E5%A5%97%E6%90%AD%E5%8D%9A%E5%AE%A2/"/>
@@ -106,9 +123,9 @@
     <category term="编程教程" scheme="https://oldman8850.github.io/categories/%E7%BC%96%E7%A8%8B%E6%95%99%E7%A8%8B/"/>
     <category term="工具开发" scheme="https://oldman8850.github.io/categories/%E7%BC%96%E7%A8%8B%E6%95%99%E7%A8%8B/%E5%B7%A5%E5%85%B7%E5%BC%80%E5%8F%91/"/>
     <category term="Next.js" scheme="https://oldman8850.github.io/tags/Next-js/"/>
+    <category term="React" scheme="https://oldman8850.github.io/tags/React/"/>
     <category term="教程" scheme="https://oldman8850.github.io/tags/%E6%95%99%E7%A8%8B/"/>
     <category term="AI编程" scheme="https://oldman8850.github.io/tags/AI%E7%BC%96%E7%A8%8B/"/>
-    <category term="React" scheme="https://oldman8850.github.io/tags/React/"/>
     <id>https://oldman8850.github.io/2026/06/12/02-%E4%BB%8E%E9%9B%B6%E6%9E%84%E5%BB%BA%E6%89%93%E5%AD%97%E7%BD%91%E7%AB%99-%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E5%BC%80%E5%8F%91/</id>
     <link href="https://oldman8850.github.io/2026/06/12/02-%E4%BB%8E%E9%9B%B6%E6%9E%84%E5%BB%BA%E6%89%93%E5%AD%97%E7%BD%91%E7%AB%99-%E6%A0%B8%E5%BF%83%E5%8A%9F%E8%83%BD%E5%BC%80%E5%8F%91/"/>
     <published>2026-06-12T06:30:00.000Z</published>
